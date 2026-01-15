@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+/* -------------------------
+   CSS VARIABLES
+-------------------------- */
+:root {
+  --background: 255 255 255;
+  --foreground: 17 24 39;
+  --card: 243 244 246;
+  --border: 229 231 235;
+}
+
+/* Dark mode variables */
+.dark {
+  --background: 17 24 39;
+  --foreground: 243 244 246;
+  --card: 31 41 55;
+  --border: 55 65 81;
+}
+
+/* -------------------------
+   BASE STYLES
+-------------------------- */
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background-color: rgb(var(--background));
+  color: rgb(var(--foreground));
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* -------------------------
+   COMMON UI HELPERS
+-------------------------- */
+.card {
+  background-color: rgb(var(--card));
+  border: 1px solid rgb(var(--border));
+  border-radius: 12px;
+  padding: 1rem;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.btn {
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-primary {
+  background-color: #2563eb;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #1d4ed8;
+}
+
+/* -------------------------
+   SMOOTH SCROLL
+-------------------------- */
+html {
+  scroll-behavior: smooth;
+}
